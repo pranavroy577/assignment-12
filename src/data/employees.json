@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "pranjal",
+    "position": "Software Engineer",
+    "email": "pranjal.doe@example.com"
+  },
+  {
+    "id": 2,
+    "name": "sourav",
+    "position": "UI/UX Designer",
+    "email": "kr.sourav@example.com"
+  },
+   {
+    "id": 3,
+    "name": "kunal",
+    "position": " Designer",
+    "email": "kr.kunal@example.com"
+  }
+]
